@@ -1,4 +1,3 @@
-# Old links
+# explorer.wayneolson.co
 
-Keeps an earlier address of the Accord working: every page here forwards to https://accord.wayneolson.co/.
-`site/assets/wayne-olson.jpg` stays at its old path so pages that still load the portrait from here keep working.
+An old address of the Accord. Every path forwards to https://wayneolson.co/accord/; the portrait stays at /assets/wayne-olson.jpg for old links.
